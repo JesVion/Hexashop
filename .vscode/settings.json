@@ -1,0 +1,7 @@
+{
+    "livePreview.defaultPreviewPath": "/Pages/index.html",
+    "liveServer.settings.port": 5502,
+    "livePreview.customExternalBrowser": "Chrome",
+    "liveServer.settings.fullReload": true,
+    "liveServer.settings.CustomBrowser": "chrome"
+}
